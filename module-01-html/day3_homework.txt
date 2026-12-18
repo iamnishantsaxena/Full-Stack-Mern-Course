@@ -1,0 +1,26 @@
+Task 1: structure the messy text. "Create coding-club.html with the skeleton. Turn this text into a structured page. You need one h1, two h2 headings, a ul for what we learn, an ol for how to join, and strong on the important line." Show on screen:
+    Coding Club Welcome Page
+    About the club
+    We meet every Friday and write code together. Beginners are welcome.
+    What we learn
+    HTML
+    CSS
+    JavaScript
+    How to join
+    Fill the form
+    Come to the first meeting
+    Bring your laptop
+    IMPORTANT: bring your own charger
+
+Task 2: a recipe page. "Build a page for your favourite dish with a title, 
+an ingredients ul, numbered steps in an ol, one strong warning, one em word, an abbr, 
+and a blockquote with a cooking tip. There are many correct answers, so compare it with 
+the structure we built in the lecture."
+
+
+Homework: 
+
+Start working on your resume page. 
+
+Make resume.html with an h1 with your name, h2 headings for About, Skills and Education, 
+a short paragraph, a ul of skills, an ol of your education, and one strong word."

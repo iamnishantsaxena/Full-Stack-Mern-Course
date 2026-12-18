@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Priya Sharma's resume">
+  <title>Priya Sharma | Resume</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="logo" href="#top">Priya Sharma</a>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img src="images/samplegirl.jpg" alt="Portrait of Priya Sharma" width="200" height="200">
+      <div class="hero-details">
+        <h1>Hi, I am Priya Sharma</h1>
+        <p>Aspiring full stack developer</p>
+      </div>
+    </section>
+
+    <section id="about" class="panel">
+      <h2>About</h2>
+      <p>I am a final-year B.Tech student who enjoys building things for the web. I am looking for an <strong>internship
+          in web development</strong> where I can learn from a team.</p>
+    </section>
+
+    <section id="skills" class="panel">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>HTML5</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Git and GitHub</li>
+      </ul>
+    </section>
+
+    <section id="education" class="panel">
+      <h2>Education</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Secondary School</h3>
+          <p>2021, Pune</p>
+        </div>
+        <div class="card">
+          <h3>Higher Secondary (Science)</h3>
+          <p>2023, Pune</p>
+        </div>
+        <div class="card">
+          <h3>B.Tech in Computer Engineering</h3>
+          <p>2023 to 2027, Pune</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="panel">
+      <h2>Experience</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Web Development Intern - Sample Company</h3>
+          <p>2026, Pune</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="panel">
+      <h2>Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Project 1</h3>
+          <p>Project name</p>
+          <a href="https://example.com">GitHub link</a>
+        </article>
+        <article class="card">
+          <h3>Project 2</h3>
+          <p>Project name</p>
+          <a href="https://example.com">GitHub link</a>
+        </article>
+        <article class="card">
+          <h3>Project 3</h3>
+          <p>Project name</p>
+          <a href="https://example.com">GitHub link</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="panel">
+      <h2>Contact</h2>
+      <p>Send me a message using the form below. (It only checks your input for now. We connect it to a server in a
+        later module.)</p>
+      <form>
+        <label for="name">Your name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Your email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="reason">Reason for contacting</label>
+        <select id="reason" name="reason">
+          <option value="internship">Internship opportunity</option>
+          <option value="project">Project collaboration</option>
+          <option value="other">Something else</option>
+        </select>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" minlength="10" required></textarea>
+
+        <button type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Priya Sharma</p>
+    <p><a href="mailto:priya@example.com">priya@example.com</a></p>
+  </footer>
+</body>
+
+</html>
