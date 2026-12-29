@@ -1,2 +1,4 @@
 .DS_Store
 module-02-css/02-final/Portfolio/images/
+node_modules/
+.env

@@ -1,0 +1,1 @@
+document.getElementById("msg").textContent = "JavaScript loaded from the server";
